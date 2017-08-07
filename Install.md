@@ -10,3 +10,5 @@ npm install font-awesome --save
 
 npm install --save bootstrap
 
+npm install node-sass --save-dev 
+
