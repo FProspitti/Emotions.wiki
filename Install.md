@@ -6,6 +6,8 @@ npm install --save @ngtools/webpack@1.2.4
 
 npm install primeng --save
 
+npm install @angular/animations --save
+
 npm install font-awesome --save
 
 npm install --save bootstrap
