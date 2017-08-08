@@ -14,3 +14,6 @@ npm install --save bootstrap
 
 npm install node-sass --save-dev 
 
+npm install bootstrap@4.0.0-alpha.6 --save
+
+
