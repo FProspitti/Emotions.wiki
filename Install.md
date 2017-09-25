@@ -18,4 +18,6 @@ npm install bootstrap@4.0.0-alpha.6 --save
 
 npm install -g typescript
 
+npm install jquery
+
 
